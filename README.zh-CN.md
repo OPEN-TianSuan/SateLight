@@ -1,6 +1,9 @@
 # SateLight：面向卫星计算的应用更新框架
 
-[![English](https://img.shields.io/badge/lang-English-blue)](README.md)
+[![Total views](https://raw.githubusercontent.com/OPEN-TianSuan/.github/main/traffic/SateLight.svg)](https://github.com/OPEN-TianSuan/.github/blob/main/traffic/SateLight.csv "Cumulative recorded repository views; updated hourly")
+[![README](https://img.shields.io/badge/README-English-blue?style=flat-square)](README.md)
+
+[English](README.md) | **Chinese**
 
 本仓库提供 ASE 2025 论文《SateLight: A Satellite Application Update Framework for Satellite Computing》的代码和实验数据，用于复现实验。上游项目：[WenJinfeng/SateLight](https://github.com/WenJinfeng/SateLight)。
 

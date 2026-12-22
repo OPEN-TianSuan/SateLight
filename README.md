@@ -1,6 +1,9 @@
-[![Chinese](https://img.shields.io/badge/lang-Chinese-blue)](README.zh-CN.md)
-
 # SateLight: A Satellite Application Update Framework for Satellite Computing
+
+[![Total views](https://raw.githubusercontent.com/OPEN-TianSuan/.github/main/traffic/SateLight.svg)](https://github.com/OPEN-TianSuan/.github/blob/main/traffic/SateLight.csv "Cumulative recorded repository views; updated hourly")
+[![README](https://img.shields.io/badge/README-Chinese-blue?style=flat-square)](README.zh-CN.md)
+
+**English** | [Chinese](README.zh-CN.md)
 
  This paper has been accepted for publication in ASE 2025!
 
